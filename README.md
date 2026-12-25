@@ -1,0 +1,32 @@
+## Hi, I'm Ilhamul (Kashif) 👋
+
+IT programme and product lead with about 10 years of experience, 8 of them at the UN World Food Programme (WFP) in Bangladesh and at headquarters in Rome. Based in Cologne, Germany.
+
+At WFP headquarters I was Global Technical Lead for **People Portal**, a self-registration platform that grew from a 2023 concept to 13 countries and about 20 million people. Before that I led digital transformation for the WFP Bangladesh country office.
+
+On this profile I rebuild, in small form, the systems I ran in the field. The data is invented, but the rules and workflows are the ones my teams used. I specify the workflows and rules, and build with Claude as my coding partner.
+
+### Live demos
+
+| Project | What it shows | Links |
+|---|---|---|
+| **Digital Attendance Management** | Attendance for programmes that pay per day worked: QR or typed ID check-in, duplicate blocking for people and households, no-show replacement from a reserve list, payments, role-based dashboards | [Live demo](https://ihkashif.github.io/digital-attendance-management/) · [Code](https://github.com/IHKashif/digital-attendance-management) |
+| **SMEP Materials Tracker** | Construction materials for a camp engineering programme: nested JSON to CSV pipeline, stock and approval rules, data-quality checks, run-out forecast, guided demo for five roles | [Live demo](https://ihkashif.github.io/smep-materials-tracker/app/) · [Dashboard](https://ihkashif.github.io/smep-materials-tracker/) · [Code](https://github.com/IHKashif/smep-materials-tracker) |
+| **Initiative control room** | A Chief of Staff tool for a technology organisation: initiative tracking, a decision log, an agent that flags open loops and drafts follow-ups | [Live demo](https://ihkashif.github.io/Profile-Portfolio/initiative-control-room/) |
+
+<p>
+  <a href="https://ihkashif.github.io/digital-attendance-management/"><img src="https://raw.githubusercontent.com/IHKashif/digital-attendance-management/main/docs/screenshot.png" width="49%" alt="Digital Attendance Management dashboard"></a>
+  <a href="https://ihkashif.github.io/smep-materials-tracker/"><img src="https://raw.githubusercontent.com/IHKashif/smep-materials-tracker/main/docs/screenshot.png" width="49%" alt="SMEP Materials Tracker dashboard"></a>
+</p>
+
+### What I work with
+
+**Delivery:** programme and product management, Agile/Scrum, requirements and UAT, multi-vendor teams, ITIL service management, business cases and cost recovery
+
+**Platforms:** AWS, Form.io, Python Flask, Azure DevOps, Power Platform, SharePoint, SugarCRM, ODK and KoboToolbox, Power BI, Tableau
+
+**Data:** Python and pandas pipelines, data-quality checks, dashboards
+
+### Contact
+
+[Portfolio](https://ihkashif.github.io/Profile-Portfolio/) · [LinkedIn](https://www.linkedin.com/in/ilhamul-huq/) · [ilhamul.huq@gmail.com](mailto:ilhamul.huq@gmail.com)
