@@ -1,6 +1,6 @@
-## Hi, I'm Ilhamul (Kashif) 👋
+## Hi, I'm Kashif - Mohammed Ilhamul Huq 👋
 
-IT programme and product lead with about 10 years of experience, 8 of them at the UN World Food Programme (WFP) in Bangladesh and at headquarters in Rome. Based in Cologne, Germany.
+IT programme and product lead with about 10 years of experience, 8 of them at the UN World Food Programme (WFP) in Bangladesh and at headquarters in Rome, Italy. Based in Cologne, Germany.
 
 At WFP headquarters I was Global Technical Lead for **People Portal**, a self-registration platform that grew from a 2023 concept to 13 countries and about 20 million people. Before that I led digital transformation for the WFP Bangladesh country office.
 
