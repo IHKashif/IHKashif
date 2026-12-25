@@ -12,11 +12,13 @@ On this profile I rebuild, in small form, the systems I ran in the field. The da
 |---|---|---|
 | **Digital Attendance Management** | Attendance for programmes that pay per day worked: QR or typed ID check-in, duplicate blocking for people and households, no-show replacement from a reserve list, payments, role-based dashboards | [Live demo](https://ihkashif.github.io/digital-attendance-management/) · [Code](https://github.com/IHKashif/digital-attendance-management) |
 | **SMEP Materials Tracker** | Construction materials for a camp engineering programme: nested JSON to CSV pipeline, stock and approval rules, data-quality checks, run-out forecast, guided demo for five roles | [Live demo](https://ihkashif.github.io/smep-materials-tracker/app/) · [Dashboard](https://ihkashif.github.io/smep-materials-tracker/) · [Code](https://github.com/IHKashif/smep-materials-tracker) |
+| **Nutrition Tracker** | Screening children under five: weight, height and MUAC, WHO z-scores (WHZ, HAZ, WAZ), MAM and SAM status, revisits and UNICEF referrals, a searchable history for every child | [Live demo](https://ihkashif.github.io/nutrition-tracker/) · [Code](https://github.com/IHKashif/nutrition-tracker) |
 | **Initiative control room** | A Chief of Staff tool for a technology organisation: initiative tracking, a decision log, an agent that flags open loops and drafts follow-ups | [Live demo](https://ihkashif.github.io/Profile-Portfolio/initiative-control-room/) |
 
 <p>
-  <a href="https://ihkashif.github.io/digital-attendance-management/"><img src="https://raw.githubusercontent.com/IHKashif/digital-attendance-management/main/docs/screenshot.png" width="49%" alt="Digital Attendance Management dashboard"></a>
-  <a href="https://ihkashif.github.io/smep-materials-tracker/"><img src="https://raw.githubusercontent.com/IHKashif/smep-materials-tracker/main/docs/screenshot.png" width="49%" alt="SMEP Materials Tracker dashboard"></a>
+  <a href="https://ihkashif.github.io/digital-attendance-management/"><img src="https://raw.githubusercontent.com/IHKashif/digital-attendance-management/main/docs/screenshot.png" width="32%" alt="Digital Attendance Management dashboard"></a>
+  <a href="https://ihkashif.github.io/nutrition-tracker/"><img src="https://raw.githubusercontent.com/IHKashif/nutrition-tracker/main/docs/screenshot.png" width="32%" alt="Nutrition Tracker dashboard"></a>
+  <a href="https://ihkashif.github.io/smep-materials-tracker/"><img src="https://raw.githubusercontent.com/IHKashif/smep-materials-tracker/main/docs/screenshot.png" width="32%" alt="SMEP Materials Tracker dashboard"></a>
 </p>
 
 ### What I work with
