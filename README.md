@@ -6,6 +6,9 @@ At WFP headquarters I was Global Technical Lead for **People Portal**, a self-re
 
 On this profile I rebuild, in small form, the systems I ran in the field. The data is invented, but the rules and workflows are the ones my teams used. I specify the workflows and rules, and build with Claude as my coding partner.
 
+> [!NOTE]
+> **Why the repositories are new.** The original systems ran inside WFP between 2018 and 2026 on internal platforms (Azure DevOps, SharePoint and Power Platform, SugarCRM, ODK and Moda), so that work and its history are not public. The rebuilds on this profile were added to GitHub in December 2026, which is why the repositories and their commit history start then.
+
 ### Live demos
 
 | Project | What it shows | Links |
