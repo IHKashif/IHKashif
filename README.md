@@ -20,10 +20,10 @@ On this profile I rebuild, in small form, the systems I ran in the field. The da
 | **Initiative control room** | A Chief of Staff tool for a technology organisation: initiative tracking, a decision log, an agent that flags open loops and drafts follow-ups | [Live demo](https://ihkashif.github.io/Profile-Portfolio/initiative-control-room/) |
 
 <p>
-  <a href="https://ihkashif.github.io/digital-attendance-management/"><img src="https://raw.githubusercontent.com/IHKashif/digital-attendance-management/main/docs/screenshot.png" width="49%" alt="Digital Attendance Management dashboard"></a>
-  <a href="https://ihkashif.github.io/nutrition-tracker/"><img src="https://raw.githubusercontent.com/IHKashif/nutrition-tracker/main/docs/screenshot.png" width="49%" alt="Nutrition Tracker dashboard"></a>
-  <a href="https://ihkashif.github.io/smep-materials-tracker/"><img src="https://raw.githubusercontent.com/IHKashif/smep-materials-tracker/main/docs/screenshot.png" width="49%" alt="SMEP Materials Tracker dashboard"></a>
-  <a href="https://ihkashif.github.io/cfm-case-management/"><img src="https://raw.githubusercontent.com/IHKashif/cfm-case-management/main/docs/screenshot.png" width="49%" alt="CFM Case Management dashboard"></a>
+  <a href="https://ihkashif.github.io/digital-attendance-management/"><img src="assets/attendance.png" width="49%" alt="Digital Attendance Management dashboard"></a>
+  <a href="https://ihkashif.github.io/smep-materials-tracker/"><img src="assets/smep.png" width="49%" alt="SMEP Materials Tracker dashboard"></a>
+  <a href="https://ihkashif.github.io/nutrition-tracker/"><img src="assets/nutrition.png" width="49%" alt="Nutrition Tracker dashboard"></a>
+  <a href="https://ihkashif.github.io/cfm-case-management/"><img src="assets/cfm.png" width="49%" alt="CFM Case Management dashboard"></a>
 </p>
 
 ### What I work with
