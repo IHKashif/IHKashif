@@ -17,6 +17,7 @@ On this profile I rebuild, in small form, the systems I ran in the field. The da
 | **SMEP Materials Tracker** | Construction materials for a camp engineering programme: nested JSON to CSV pipeline, stock and approval rules, data-quality checks, run-out forecast, guided demo for five roles | [Live demo](https://ihkashif.github.io/smep-materials-tracker/app/) · [Dashboard](https://ihkashif.github.io/smep-materials-tracker/) · [Code](https://github.com/IHKashif/smep-materials-tracker) |
 | **Nutrition Tracker** | Screening children under five: weight, height and MUAC, WHO z-scores (WHZ, HAZ, WAZ), MAM and SAM status, revisits and UNICEF referrals, a searchable history for every child | [Live demo](https://ihkashif.github.io/nutrition-tracker/) · [Code](https://github.com/IHKashif/nutrition-tracker) |
 | **CFM Case Management** | Complaints and feedback from camp helpdesks: two QR scans route each case, a case manager phone app, escalation to the manager past the deadline, call-backs to close the loop, reopen within 7 days | [Live demo](https://ihkashif.github.io/cfm-case-management/) · [Code](https://github.com/IHKashif/cfm-case-management) |
+| **People Portal** (concept) | Self-registration on a phone in English and Arabic: sign in with nationality and document, password recovery by SMS code or questions, household and family registration with age rules, update mode and support chat. A separate admin page with a dashboard and map by country | [Live demo](https://ihkashif.github.io/people-portal/) · [Admin page](https://ihkashif.github.io/people-portal/admin/) · [Code](https://github.com/IHKashif/people-portal) |
 | **Initiative control room** | A Chief of Staff tool for a technology organisation: initiative tracking, a decision log, an agent that flags open loops and drafts follow-ups | [Live demo](https://ihkashif.github.io/Profile-Portfolio/initiative-control-room/) |
 
 <p>
@@ -24,6 +25,8 @@ On this profile I rebuild, in small form, the systems I ran in the field. The da
   <a href="https://ihkashif.github.io/smep-materials-tracker/"><img src="assets/smep.png" width="49%" alt="SMEP Materials Tracker dashboard"></a>
   <a href="https://ihkashif.github.io/nutrition-tracker/"><img src="assets/nutrition.png" width="49%" alt="Nutrition Tracker dashboard"></a>
   <a href="https://ihkashif.github.io/cfm-case-management/"><img src="assets/cfm.png" width="49%" alt="CFM Case Management dashboard"></a>
+  <a href="https://ihkashif.github.io/people-portal/"><img src="assets/people-app.png" width="49%" alt="People Portal registrant app"></a>
+  <a href="https://ihkashif.github.io/people-portal/admin/"><img src="assets/people-admin.png" width="49%" alt="People Portal admin dashboard"></a>
 </p>
 
 ### What I work with
