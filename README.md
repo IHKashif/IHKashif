@@ -29,6 +29,19 @@ On this profile I rebuild, in small form, the systems I ran in the field. The da
   <a href="https://ihkashif.github.io/people-portal/admin/"><img src="assets/people-admin.png" width="49%" alt="People Portal admin dashboard"></a>
 </p>
 
+### Rome 🇮🇹
+
+My tribute to Rome, a city I called home: **Sky-High**, a flight simulator over the real city at true size, playable in the browser. It has about 92,000 buildings from open map data, the monuments, street life, six seasons, and voices in Italian, English, Arabic and Bengali.
+
+[Play it](https://ihkashif.github.io/sky-high-flight-simulator/) · [About the project](https://github.com/IHKashif/sky-high-flight-simulator)
+
+<p>
+  <a href="https://ihkashif.github.io/sky-high-flight-simulator/"><img src="assets/rome.jpg" width="49%" alt="Flying over the rooftops of Rome in the evening light"></a>
+  <a href="https://ihkashif.github.io/sky-high-flight-simulator/"><img src="assets/rome-navona.jpg" width="49%" alt="Piazza Navona from above, full of people"></a>
+</p>
+
+I am starting with the cities I have lived in. Next: Cologne, then Brisbane, then Chattogram.
+
 ### What I work with
 
 **Delivery:** programme and product management, Agile/Scrum, requirements and UAT, multi-vendor teams, ITIL service management, business cases and cost recovery
